@@ -1,0 +1,6 @@
+{
+  "name": "Generator RPP SD & SDLB",
+  "description": "Aplikasi pembuat RPP otomatis untuk guru SD Kelas 5 dan SDLB. Mendukung kurikulum merdeka dengan opsi kekhususan untuk SLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
